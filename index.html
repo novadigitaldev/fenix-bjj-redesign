@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenix Brazilian Jiu Jitsu | Woburn & Tewksbury</title>
+<style>
+:root{--bg:#05060d;--c1:#00f0ff;--c2:#ff3df2;--c3:#ffb800;--tx:#e8ecff;--mut:#8b93b8}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(rgba(0,240,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%);z-index:-1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(5,6,13,.7);border-bottom:1px solid rgba(0,240,255,.2);z-index:9}
+.logo{font-weight:800;letter-spacing:.3em;color:var(--c1);text-shadow:0 0 12px var(--c1)}
+nav a{color:var(--mut);text-decoration:none;margin-left:24px;font-size:.85rem;letter-spacing:.15em;text-transform:uppercase}nav a:hover{color:var(--c1)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:0 6vw;position:relative}
+.hero:after{content:"";position:absolute;right:-10vw;top:10%;width:50vw;height:50vw;border-radius:50%;background:radial-gradient(circle,rgba(255,61,242,.35),rgba(0,240,255,.15) 45%,transparent 70%);filter:blur(30px);z-index:-1;animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.15);opacity:.7}}
+.tag{color:var(--c1);letter-spacing:.35em;font-size:.8rem;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,7vw,5.5rem);line-height:1.05;margin:16px 0;font-weight:900;background:linear-gradient(90deg,#fff,var(--c1) 50%,var(--c2));-webkit-background-clip:text;color:transparent}
+.hero p{max-width:600px;color:var(--mut);font-size:1.15rem}
+.btn{display:inline-block;margin-top:32px;padding:16px 34px;color:#000;background:linear-gradient(90deg,var(--c1),var(--c2));font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);box-shadow:0 0 30px rgba(0,240,255,.5);transition:.3s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;padding:0 6vw;margin:-20px 0 80px}
+.stat{padding:24px;border:1px solid rgba(0,240,255,.25);background:rgba(10,14,30,.7);text-align:center}
+.stat b{display:block;font-size:2.4rem;color:var(--c1);text-shadow:0 0 14px var(--c1)}.stat span{color:var(--mut);font-size:.8rem;letter-spacing:.15em;text-transform:uppercase}
+section{padding:70px 6vw}
+h2{font-size:clamp(1.6rem,4vw,2.6rem);margin-bottom:12px;letter-spacing:.05em}h2 em{font-style:normal;color:var(--c2)}
+.sub{color:var(--mut);margin-bottom:40px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{padding:30px;background:linear-gradient(160deg,rgba(0,240,255,.07),rgba(255,61,242,.05));border:1px solid rgba(255,255,255,.1);position:relative;transition:.3s}
+.card:hover{border-color:var(--c1);box-shadow:0 0 30px rgba(0,240,255,.25);transform:translateY(-6px)}
+.card h3{color:var(--c1);margin-bottom:8px;letter-spacing:.08em}.card p{color:var(--mut)}
+.num{position:absolute;top:12px;right:18px;font-size:.75rem;color:var(--c3);letter-spacing:.2em}
+.quote{font-style:italic}.quote small{display:block;margin-top:14px;color:var(--c3);font-style:normal;letter-spacing:.15em}
+.loc h3{color:var(--c2)}.loc a{color:var(--c1);text-decoration:none}
+.cta{text-align:center;background:radial-gradient(ellipse at center,rgba(255,61,242,.2),transparent 70%)}
+footer{padding:40px 6vw;border-top:1px solid rgba(0,240,255,.2);color:var(--mut);text-align:center;font-size:.85rem}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}.reveal.in{opacity:1;transform:none}
+</style></head><body>
+<nav><div class="logo">FENIX//BJJ</div><div><a href="#programs">Programs</a><a href="#why">Why BJJ</a><a href="#members">Members</a><a href="#locations">Locations</a></div></nav>
+<header class="hero"><div class="tag">Est. 2007 · Woburn &amp; Tewksbury, MA</div>
+<h1>Evolve Your<br>Game. Rise.</h1>
+<p>18 years of 5-star Brazilian Jiu Jitsu. Programs for absolute beginners, black belts and everyone in between.</p>
+<div><a class="btn" href="#locations">Book Free Intro Class</a></div></header>
+<div class="stats"><div class="stat"><b data-n="400">0</b><span>Active members</span></div><div class="stat"><b data-n="50">0</b><span>Classes / week</span></div><div class="stat"><b data-n="18">0</b><span>Years of Fenix</span></div><div class="stat"><b data-n="2">0</b><span>Locations</span></div></div>
+<section id="perks"><h2>Membership <em>Perks</em></h2><p class="sub">Free, one-on-one intro class customized to your level. Limited spots.</p><div class="grid">
+<div class="card reveal"><span class="num">01</span><h3>No Contracts</h3><p>Month-to-month with 30-day notice. Prices locked for one year. No yearly fees.</p></div>
+<div class="card reveal"><span class="num">02</span><h3>Year-Round</h3><p>Join anytime. Classes run through summers and school breaks.</p></div>
+<div class="card reveal"><span class="num">03</span><h3>Discounts</h3><p>Family bundles and offers for women, law enforcement, military and firefighters.</p></div></div></section>
+<section id="programs"><h2>Our <em>Programs</em></h2><p class="sub">Classes for children, teens and adults of all levels.</p><div class="grid">
+<div class="card reveal"><span class="num">KIDS</span><h3>Ages 3–12</h3><p>Confidence, discipline and fun on the mat.</p></div>
+<div class="card reveal"><span class="num">ADULTS / TEENS</span><h3>Ages 13+</h3><p>Fundamentals to advanced training, early mornings through evenings.</p></div></div></section>
+<section id="why"><h2>Why <em>Jiu Jitsu?</em></h2><div class="grid">
+<div class="card reveal"><h3>Physical</h3><p>Show up, listen, train hard. The rest takes care of itself.</p></div>
+<div class="card reveal"><h3>Mental</h3><p>Quiet overthinking. Relieve stress and keep your mind at ease.</p></div>
+<div class="card reveal"><h3>Social</h3><p>Go far together. Bring a friend or make a hundred new ones.</p></div></div></section>
+<section id="members"><h2>What Members <em>Say</em></h2><div class="grid">
+<div class="card quote reveal">“Home to some of the most genuine people you will find anywhere. I couldn't ask for a better place to start jiu jitsu.”<small>JUSTIN TORNAME</small></div>
+<div class="card quote reveal">“Great training and great people. Perfect for a seasoned competitor or someone who's never done jiu jitsu.”<small>JOSEPH CAMERON</small></div>
+<div class="card quote reveal">“Great staff that is attentive and patient. Excellent teachers. Highly recommended.”<small>JOSE OTERO</small></div></div></section>
+<section id="locations"><h2>Two Locations. <em>One Team.</em></h2><div class="grid loc">
+<div class="card reveal"><h3>Woburn, MA</h3><p>911 Main St, Woburn, MA 01801<br><a href="tel:7814200390">781-420-0390</a><br><a href="mailto:bjjfenix@gmail.com">bjjfenix@gmail.com</a></p></div>
+<div class="card reveal"><h3>Tewksbury, MA</h3><p>1830 Main St, Tewksbury, MA 01876<br><a href="tel:3392212306">339-221-2306</a><br><a href="mailto:fenixbjjtewksbury@gmail.com">fenixbjjtewksbury@gmail.com</a></p></div></div></section>
+<section class="cta"><h2>“I wish I had <em>started sooner.</em>”</h2><p class="sub" style="margin:0 auto">The number one thing students tell us. Start today.</p><a class="btn" href="#locations">Book Your Free Intro</a></section>
+<footer>© Fenix Brazilian Jiu Jitsu · Redesign concept</footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-n]').forEach(el=>{const t=+el.dataset.n;let i=0;const s=setInterval(()=>{i+=Math.ceil(t/50);if(i>=t){i=t;clearInterval(s)}el.textContent=i+(t>=50?'+':'')},30)});
+</script></body></html>
